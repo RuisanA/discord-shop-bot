@@ -61,6 +61,19 @@ process.env.TZ = "Asia/Tokyo";
 ("use strict");
 let guildId;
 
+http
+  .createServer(function (request, response) {
+    try {
+      response.writeHead(200, { "Content-Type": "text/plain;charset=utf-8" });
+      response.end(
+        `ログイン`
+      );
+    } catch (e) {
+      console.log(e);
+    }
+  })
+  .listen(3000);
+
 if (process.env.DISCORD_BOT_TOKEN == undefined) {
   console.error("tokenが設定されていません！");
   process.exit(0);
