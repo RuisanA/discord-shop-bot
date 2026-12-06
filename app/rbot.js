@@ -1610,7 +1610,7 @@ client.on("interactionCreate", async (interaction) => {
         role = interaction.options.getRole("ロール") || "undefined";
       const embed = new MessageEmbed()
         .setTitle("ぷにぷに代行")
-        .setDescription(`メールアドレスとパスワードに間違いがないようにしてください。ワイポ代行の際は**強敵取得は無料**です。**レアドロありのため秘伝書大量に落ちます**\n\n1.5万ワイポ 500円\n2.10万ワイポ 1000円\n3.20万ワイポ 2000円\n4.30万ワイポ 2500円\n5.40万ワイポ 3500円\n6.50万ワイポ 4500円\n7.イベ終わり(メンテまたはメンテ後)まで 1000円\n8.取り巻き撃破 300円\n9.強敵取得 300円\n10.ステージ進行 1000円\n\nお支払い方法<#1527588309780402267>`)
+        .setDescription(`メールアドレスとパスワードに間違いがないようにしてください。ワイポ代行の際は**強敵取得は無料**です。**レアドロありのため秘伝書大量に落ちます**\n\n1.強敵取得 300円\n2.強敵完凸 1000円\n3.取り巻き撃破 300円\n4.ステージ進行 1000円\n5.秘伝書カンスト 2000円\n6.スキル書カンスト 3000円\n7.ニャビロン遺跡全クリア(表・裏両方) 500円\n\nお支払い方法<#1527588309780402267>`)
         .setImage("https://s.nhn-playart.com/smartgame/spn/games/yokai-punipuni/official/home/img/ogp.jpg")
         .setColor("RANDOM")
       interaction.reply({
