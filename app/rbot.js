@@ -1620,8 +1620,8 @@ client.on("interactionCreate", async (interaction) => {
         role = interaction.options.getRole("ロール") || "undefined";
       const embed = new MessageEmbed()
         .setTitle("ぷにぷに代行")
-        .setDescription(`メールアドレスとパスワードに間違いがないようにしてください。ワイポ代行の際は**強敵取得は無料**です。**レアドロありのため秘伝書大量に落ちます**\n\n1.強敵取得 300円\n2.強敵完凸 1000円\n3.取り巻き撃破 300円\n4.ステージ進行 1000円\n5.秘伝書カンスト 2000円\n6.スキル書カンスト 3000円\n7.ニャビロン遺跡全クリア(表・裏両方) 500円\n\nお支払い方法<#1527588309780402267>`)
-        .setImage("https://s.nhn-playart.com/smartgame/spn/games/yokai-punipuni/official/home/img/ogp.jpg")
+        .setDescription(`メールアドレスとパスワードに間違いがないようにしてください。ワイポ代行の際は**強敵取得は無料**です。**レアドロありのため秘伝書大量に落ちます**\n\n1.5万ワイポ 500円\n2.10万ワイポ 1000円\n3.20万ワイポ 2000円\n4.30万ワイポ 3000円\n5.40万ワイポ 4000円\n6.50万ワイポ 5000円\n7.イベ終わり(推定100万メンテまたはメンテ後)まで 7000円\n7.強敵取得 300円\n8.強敵完凸 1000円\n9.ステージ進行 1000円\n10.取り巻き撃破 300円\n\nお支払い方法<#1527588309780402267>`)
+        .setImage("https://media.discordapp.net/attachments/1365763128851435633/1581944507367292938/image.png?ex=6b239721&is=6b2245a1&hm=1ea5641235ce20d45c9526ae2414ddc7ba2c321844d9e3b217c14cefcd557070&format=webp&quality=lossless")
         .setColor("RANDOM")
       interaction.reply({
         embeds: [embed],
