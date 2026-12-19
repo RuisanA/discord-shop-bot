@@ -1621,7 +1621,7 @@ client.on("interactionCreate", async (interaction) => {
       const embed = new MessageEmbed()
         .setTitle("ぷにぷに代行")
         .setDescription(`メールアドレスとパスワードに間違いがないようにしてください。ワイポ代行の際は**強敵取得は無料**です。**レアドロありのため秘伝書大量に落ちます**\n\n1.5万ワイポ 500円\n2.10万ワイポ 800円\n3.20万ワイポ 1600円\n4.30万ワイポ 2200円\n5.40万ワイポ 3000円\n6.50万ワイポ 4000円\n7.イベ終わり(推定100万メンテまたはメンテ後)まで 6000円\n7.強敵取得 300円\n8.強敵完凸 1000円\n9.ステージ進行 1000円\n10.取り巻き撃破 300円\n\nお支払い方法<#1527588309780402267>`)
-        .setImage("https://media.discordapp.net/attachments/1361642923430514864/1582953927119347862/image.png?ex=6b24a03a&is=6b234eba&hm=94f744de50bb61d37efd7fee03b84ad52e3c9e8c69e44fc448a63adac5c084da&format=webp&quality=lossless&width=640&height=361")
+        .setImage("https://media.discordapp.net/attachments/1361642923430514864/1583812642294997072/image.png?ex=6b27bff7&is=6b266e77&hm=85b2f9779a703536d0f7826529a39d3116a0a5071f6e509f959d7b35dfb5f8c1&format=webp&quality=lossless")
         .setColor("RANDOM")
       interaction.reply({
         embeds: [embed],
